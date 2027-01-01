@@ -1,1 +1,4 @@
-#README.md
+# On ignore tout, sauf le notebook et ce fichier
+*
+!.gitignore
+!dataset_anilist_v1.ipynb
